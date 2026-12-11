@@ -1,0 +1,238 @@
+{
+  "generatedAt": "2026-12-11T02:34:07.546Z",
+  "apiBase": "https://plucklive.com",
+  "steps": {
+    "scoreHook": [
+      {
+        "hook": "Stop buying bitter matcha",
+        "score": 1.62,
+        "verdict": "strong",
+        "probabilities": {
+          "0": 0.09743460626040758,
+          "1": 0.3344426598986111,
+          "2": 0.41766716196600695,
+          "3": 0.15045557187497455
+        },
+        "engine": "gemini-decision-1",
+        "latencyMs": 199
+      },
+      {
+        "hook": "Your skin barrier called, it wants this serum",
+        "score": 1.67,
+        "verdict": "strong",
+        "probabilities": {
+          "0": 0.08996953465411697,
+          "1": 0.3139718655426783,
+          "2": 0.43276619769770985,
+          "3": 0.16329240210549484
+        },
+        "engine": "gemini-decision-1",
+        "latencyMs": 193
+      },
+      {
+        "hook": "3 reasons your TikTok Shop listing is not converting",
+        "score": 1.37,
+        "verdict": "average",
+        "probabilities": {
+          "0": 0.20183419441999914,
+          "1": 0.35845413370340673,
+          "2": 0.307091348624874,
+          "3": 0.13262032325172013
+        },
+        "engine": "gemini-decision-1",
+        "latencyMs": 190
+      }
+    ],
+    "urlMarkdown": {
+      "url": "https://plucklive.com/for/skincare",
+      "title": "Pluck for Skincare & Serums | Interactive AI TikTok Shop Host",
+      "description": "24/7 AI video hosts that answer skincare ingredient questions live. Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos.",
+      "canonical": "https://plucklive.com/for/skincare",
+      "price": null,
+      "currency": null,
+      "headings": [
+        "# 24/7 AI video hosts that answer skincare ingredient questions live",
+        "## Top shopper questions answered live for Skincare & Serums",
+        "## Explore other ecommerce verticals"
+      ],
+      "markdown": "Pluck for Skincare & Serums \n \n# 24/7 AI video hosts that answer skincare ingredient questions live\n\n \nPaste any Shopify or TikTok Shop product link. Pluck reads your verified specs, voices a 24/7 interactive AI host with Gemini 3.8 TTS, exports a ready-to-post 9:16 TikTok MP4 video, and gives you a one-line store embed. \n\n \n\n Launch Pro Host ($5 once) \n Start Free in Studio \n Watch Live Demo \n \n\n \n\n \n## Top shopper questions answered live for Skincare & Serums\n\n \nEvery reply stays strictly locked to your real price, stock, and product sheet. \n \n\n Show texture on skin \n Safe for sensitive skin? Active percentage? Morning or night routine? \n \n \n\n \n\n \n## Explore other ecommerce verticals\n\n \n Supplements & Nutrition Specialty Coffee & Gear Matcha & Ceremonial Tea Beauty & Cosmetics Pet Care & Treats Kitchenware & Cookware Fitness & Recovery Gear Jewelry & Everyday Gold",
+      "links": [
+        {
+          "text": "Launch Pro Host ($5 once)",
+          "href": "https://plucklive.com/api/billing/instant?plan=pass"
+        },
+        {
+          "text": "Start Free in Studio",
+          "href": "https://plucklive.com/studio"
+        },
+        {
+          "text": "Watch Live Demo",
+          "href": "https://plucklive.com/"
+        },
+        {
+          "text": "Supplements & Nutrition",
+          "href": "https://plucklive.com/for/supplements"
+        },
+        {
+          "text": "Specialty Coffee & Gear",
+          "href": "https://plucklive.com/for/coffee"
+        },
+        {
+          "text": "Matcha & Ceremonial Tea",
+          "href": "https://plucklive.com/for/matcha"
+        },
+        {
+          "text": "Beauty & Cosmetics",
+          "href": "https://plucklive.com/for/beauty"
+        },
+        {
+          "text": "Pet Care & Treats",
+          "href": "https://plucklive.com/for/pet-care"
+        },
+        {
+          "text": "Kitchenware & Cookware",
+          "href": "https://plucklive.com/for/kitchenware"
+        },
+        {
+          "text": "Fitness & Recovery Gear",
+          "href": "https://plucklive.com/for/fitness-gear"
+        },
+        {
+          "text": "Jewelry & Everyday Gold",
+          "href": "https://plucklive.com/for/jewelry"
+        }
+      ],
+      "jsonLdTypes": [
+        "SoftwareApplication",
+        "Offer",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "wordCount": 136,
+      "latencyMs": 34
+    },
+    "shopifyExtract": {
+      "sourceUrl": "https://plucklive.com/for/skincare",
+      "title": "Pluck for Skincare & Serums | Interactive AI TikTok Shop Host",
+      "brand": "Plucklive",
+      "priceUsd": 0,
+      "currency": "USD",
+      "description": "24/7 AI video hosts that answer skincare ingredient questions live. Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos.",
+      "imageUrl": "https://plucklive.com/og.png",
+      "variants": [
+        {
+          "id": "v-default",
+          "label": "Standard",
+          "priceCents": 0,
+          "inStock": true
+        }
+      ],
+      "facts": [
+        "24/7 AI video hosts that answer skincare ingredient questions live.",
+        "Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos."
+      ]
+    },
+    "seoMetaAudit": {
+      "url": "https://plucklive.com/",
+      "seoGeoScore": 90,
+      "grade": "A",
+      "title": {
+        "text": "Pluck | TikTok Shop Compliance Guard & 23 Ecommerce APIs",
+        "length": 56,
+        "ok": true
+      },
+      "description": {
+        "text": "Audit Shopify stores against 18 TikTok Shop US rules before Dec 8 AHR payout freezes. Free 25-SKU scanner, Chrome extension, and 23 x402/MPP/MCP APIs.",
+        "length": 150,
+        "ok": true
+      },
+      "canonical": null,
+      "h1Count": 1,
+      "hasViewport": true,
+      "hasOpenGraph": true,
+      "hasTwitterCard": true,
+      "jsonLdTypes": [
+        "SoftwareApplication",
+        "Offer"
+      ],
+      "hasLlmsTxt": true,
+      "robotsTxtFound": true,
+      "aiCrawlersBlocked": [],
+      "fixes": [
+        "Add <link rel=\"canonical\"> to consolidate ranking signals."
+      ],
+      "latencyMs": 22
+    },
+    "mcpExtractUrlMarkdown": {
+      "url": "https://plucklive.com/for/skincare",
+      "title": "Pluck for Skincare & Serums | Interactive AI TikTok Shop Host",
+      "description": "24/7 AI video hosts that answer skincare ingredient questions live. Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos.",
+      "canonical": "https://plucklive.com/for/skincare",
+      "price": null,
+      "currency": null,
+      "headings": [
+        "# 24/7 AI video hosts that answer skincare ingredient questions live",
+        "## Top shopper questions answered live for Skincare & Serums",
+        "## Explore other ecommerce verticals"
+      ],
+      "markdown": "Pluck for Skincare & Serums \n \n# 24/7 AI video hosts that answer skincare ingredient questions live\n\n \nPaste any Shopify or TikTok Shop product link. Pluck reads your verified specs, voices a 24/7 interactive AI host with Gemini 3.8 TTS, exports a ready-to-post 9:16 TikTok MP4 video, and gives you a one-line store embed. \n\n \n\n Launch Pro Host ($5 once) \n Start Free in Studio \n Watch Live Demo \n \n\n \n\n \n## Top shopper questions answered live for Skincare & Serums\n\n \nEvery reply stays strictly locked to your real price, stock, and product sheet. \n \n\n Show texture on skin \n Safe for sensitive skin? Active percentage? Morning or night routine? \n \n \n\n \n\n \n## Explore other ecommerce verticals\n\n \n Supplements & Nutrition Specialty Coffee & Gear Matcha & Ceremonial Tea Beauty & Cosmetics Pet Care & Treats Kitchenware & Cookware Fitness & Recovery Gear Jewelry & Everyday Gold",
+      "links": [
+        {
+          "text": "Launch Pro Host ($5 once)",
+          "href": "https://plucklive.com/api/billing/instant?plan=pass"
+        },
+        {
+          "text": "Start Free in Studio",
+          "href": "https://plucklive.com/studio"
+        },
+        {
+          "text": "Watch Live Demo",
+          "href": "https://plucklive.com/"
+        },
+        {
+          "text": "Supplements & Nutrition",
+          "href": "https://plucklive.com/for/supplements"
+        },
+        {
+          "text": "Specialty Coffee & Gear",
+          "href": "https://plucklive.com/for/coffee"
+        },
+        {
+          "text": "Matcha & Ceremonial Tea",
+          "href": "https://plucklive.com/for/matcha"
+        },
+        {
+          "text": "Beauty & Cosmetics",
+          "href": "https://plucklive.com/for/beauty"
+        },
+        {
+          "text": "Pet Care & Treats",
+          "href": "https://plucklive.com/for/pet-care"
+        },
+        {
+          "text": "Kitchenware & Cookware",
+          "href": "https://plucklive.com/for/kitchenware"
+        },
+        {
+          "text": "Fitness & Recovery Gear",
+          "href": "https://plucklive.com/for/fitness-gear"
+        },
+        {
+          "text": "Jewelry & Everyday Gold",
+          "href": "https://plucklive.com/for/jewelry"
+        }
+      ],
+      "jsonLdTypes": [
+        "SoftwareApplication",
+        "Offer",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "wordCount": 136,
+      "latencyMs": 17,
+      "x402Endpoint": "https://plucklive.com/api/x402/url-markdown"
+    }
+  }
+}
